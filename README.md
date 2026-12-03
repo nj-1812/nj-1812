@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:002147,100:4169e1&height=210&section=header&text=NIHITHA%20JULIET%20A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=CEO%20%26%20Co-Founder%2C%20BioPaditix%20MedTech%20%7C%20Research%20Intern%2C%20Google%20%7C%2012x%20Hackathon%20Winner&descAlignY=56&descSize=14" alt="Nihitha Juliet Arockiasamy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:002147,100:4169e1&height=210&section=header&text=NIHITHA%20JULIET%20A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=CEO%20and%20Co-Founder%2C%20BioPaditix%20MedTech%20%7C%20Research%20Intern%2C%20Google%20%7C%2012x%20Hackathon%20Winner&descAlignY=56&descSize=14" alt="Nihitha Juliet Arockiasamy" />
 </p>
 
 <p align="center">
