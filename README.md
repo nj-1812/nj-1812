@@ -142,16 +142,10 @@ Contributing bug fixes to **[goprocker/Islet](https://github.com/goprocker/Islet
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nj-1812&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies" />
+  <img src="https://github-trophies.vercel.app/?username=nj-1812&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies" />
 </p>
 
 ---
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nj-1812&bg_color=0d1117&color=c084fc&line=6e40c9&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c084fc,50:6e40c9,100:0d1117&height=100&section=footer" alt="" />
