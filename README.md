@@ -1,17 +1,17 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:c084fc&height=200&section=header&text=NIHITHA%20JULIET%20A&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Open%20Source%20Contributor%20%7C%20Hackathoner&descAlignY=58&descSize=15" alt="Nihitha Juliet A" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:002147,100:4169e1&height=200&section=header&text=NIHITHA%20JULIET%20A&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Open%20Source%20Contributor%20%7C%20Hackathoner&descAlignY=58&descSize=15" alt="Nihitha Juliet A" />
 </p>
 
 <p align="center">
   <a href="https://github.com/nj-1812">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Nihitha+%F0%9F%91%8B;I+build+full-stack+apps+with+React+%2B+AI;Shipping+projects+on+Vercel+%E2%9A%A1;Open+source+contributor+%F0%9F%8C%B1" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4169E1&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Nihitha+%F0%9F%91%8B;I+build+full-stack+apps+with+React+%2B+AI;Shipping+projects+on+Vercel+%E2%9A%A1;Open+source+contributor+%F0%9F%8C%B1" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nj-1812&label=Profile%20views&color=6e40c9&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/nj-1812?label=Followers&style=flat&color=6e40c9" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=nj-1812&label=Profile%20views&color=4169e1&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/nj-1812?label=Followers&style=flat&color=4169e1" alt="Followers" />
 </p>
 
 ---
@@ -148,5 +148,5 @@ Contributing bug fixes to **[goprocker/Islet](https://github.com/goprocker/Islet
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c084fc,50:6e40c9,100:0d1117&height=100&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4169e1,50:002147,100:0d1117&height=100&section=footer" alt="" />
 </p>
