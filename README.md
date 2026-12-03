@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nj-1812&label=Profile%20views&color=4169e1&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/nj-1812?label=Followers&style=flat&color=4169e1" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/nj-1812?label=Followers&style=flat&color=4169e1&cacheSeconds=3600" alt="Followers" />
   <img src="https://img.shields.io/badge/Hackathon%20wins-12-002147?style=flat" alt="12 hackathon wins" />
 </p>
 
@@ -183,7 +183,7 @@ Contributing bug fixes to **[goprocker/Islet](https://github.com/goprocker/Islet
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=nj-1812&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies" />
+  <img src="https://github-trophies.vercel.app/?username=nj-1812&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7&rank=-%3F" alt="GitHub trophies" />
 </p>
 
 ---
