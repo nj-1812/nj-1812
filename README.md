@@ -31,28 +31,7 @@ I build **AI systems at the intersection of machine learning, multi-agent orches
 - 👩‍💼 President, **Microsoft Club Sathyabama** · 👩‍💻 Vice Chairperson, **ACM-W SIST**
 - 🎓 BE, Computer Science & Business Systems, **Sathyabama Institute of Science & Technology** ('29)
 - 💬 Open to conversations on **healthcare AI, agentic systems and AI for social good**
-
-```js
-const nihitha = {
-  pronouns: "she/her",
-  location: "Chennai, India 🇮🇳",
-
-  focus: [
-    "Healthcare AI", "Multi-Agent Systems",
-    "Explainable & Responsible AI",
-    "Predictive Analytics", "LLM Applications",
-  ],
-
-  tech: {
-    languages: ["Python", "Java", "C++", "JS", "TS", "SQL"],
-    ml:        ["PyTorch", "TensorFlow", "scikit-learn",
-                "CatBoost", "XGBoost", "SHAP"],
-    llm:       ["LangChain", "LangGraph", "RAG", "FAISS", "Pinecone"],
-    web:       ["React", "Next.js", "Node.js", "FastAPI", "Flask"],
-    cloud:     ["AWS", "Azure", "Docker", "GitHub Actions"],
-  },
-};
-```
+- 📍 Based in **Chennai, India**
 
 ---
 
