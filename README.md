@@ -22,56 +22,37 @@
 
 ## 🎯 About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I build **AI systems at the intersection of machine learning, multi-agent orchestration and healthcare**, focused on models that are explainable, measurable and deployable.
+
+- 🩺 CEO & Co-Founder, **BioPaditix MedTech**: leading product and engineering
+- 🔬 Student Research Intern at **Google**
+- 💳 Ex-AI Builder Intern at **Razorpay**
+- 🏆 **12× National Hackathon Winner**
+- 👩‍💼 President, **Microsoft Club Sathyabama** · 👩‍💻 Vice Chairperson, **ACM-W SIST**
+- 🎓 BE, Computer Science & Business Systems, **Sathyabama Institute of Science & Technology** ('29)
+- 💬 Open to conversations on **healthcare AI, agentic systems and AI for social good**
 
 ```js
 const nihitha = {
   pronouns: "she/her",
   location: "Chennai, India 🇮🇳",
-  education: "BE, Computer Science & Business Systems @ Sathyabama ('29)",
-
-  roles: [
-    "CEO & Co-Founder @ BioPaditix MedTech",
-    "Student Research Intern @ Google",
-    "Ex-AI Builder Intern @ Razorpay",
-  ],
 
   focus: [
-    "Healthcare AI",
-    "Multi-Agent Systems",
+    "Healthcare AI", "Multi-Agent Systems",
     "Explainable & Responsible AI",
-    "Predictive Analytics",
-    "LLM Applications",
+    "Predictive Analytics", "LLM Applications",
   ],
 
   tech: {
-    languages: ["Python", "Java", "C++", "JavaScript", "TypeScript", "SQL"],
-    ml:        ["PyTorch", "TensorFlow", "scikit-learn", "CatBoost", "XGBoost", "SHAP"],
+    languages: ["Python", "Java", "C++", "JS", "TS", "SQL"],
+    ml:        ["PyTorch", "TensorFlow", "scikit-learn",
+                "CatBoost", "XGBoost", "SHAP"],
     llm:       ["LangChain", "LangGraph", "RAG", "FAISS", "Pinecone"],
-    web:       ["React", "Next.js", "Node.js", "Express", "FastAPI", "Flask"],
+    web:       ["React", "Next.js", "Node.js", "FastAPI", "Flask"],
     cloud:     ["AWS", "Azure", "Docker", "GitHub Actions"],
   },
 };
 ```
-
-</td>
-<td width="42%" valign="top">
-
-I build **AI systems at the intersection of machine learning, multi-agent orchestration and healthcare**, focused on models that are explainable, measurable and deployable.
-
-- 🩺 Leading product & engineering at **BioPaditix MedTech**
-- 🔬 Student Research Intern at **Google**
-- 💳 Ex-AI Builder Intern at **Razorpay**
-- 🏆 **12× National Hackathon Winner**
-- 👩‍💼 President, **Microsoft Club Sathyabama**
-- 👩‍💻 Vice Chairperson, **ACM-W SIST**
-- 💬 Open to conversations on **healthcare AI, agentic systems and AI for social good**
-
-</td>
-</tr>
-</table>
 
 ---
 
