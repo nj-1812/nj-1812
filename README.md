@@ -86,7 +86,7 @@ Specialised LLM agents split a question, retrieve, synthesise and validate, retu
 - 🥇 **AI CHEM HACKNOVATE** (24 hrs, solo) · Dhanalakshmi Srinivasan University
 - 🥇 **National Level Ideathon, NexTech** · B.S. Abdur Rahman Crescent Institute
 
-🌱 **Open source:** bug fixes to [goprocker/Islet](https://github.com/goprocker/Islet), an open-source Dynamic Island for Windows ([my PRs ↗](https://github.com/goprocker/Islet/pulls?q=is%3Apr+author%3Anj-1812))
+🌱 **Open source:** bug fixes to [goprocker/Islet](https://github.com/goprocker/Islet), an open-source Dynamic Island for Windows ([my PRs ↗](https://github.com/goprocker/Islet/pulls?q=is%3Apr+author%3Anj-1812)), and AI reliability fixes to [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack), a developer productivity dashboard: retries, timeouts and fallbacks for its LLM features ([PRs in review ↗](https://github.com/Priyanshu-byte-coder/devtrack/pulls?q=is%3Apr+author%3Anj-1812))
 
 ---
 
